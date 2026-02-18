@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlirtAkademie – Dating & Beziehungsratgeber</title>
+    <meta name="description" content="FlirtAkademie – Dein professioneller Blog rund um Dating, Flirten und erfolgreiche Beziehungen.">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(180deg, #fff1f7, #f3e8ff);
+            color: #1a1a1a;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff4d8d, #7c3aed, #06b6d4);
+            background-size: 200% 200%;
+            animation: gradientMove 8s ease infinite;
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        nav {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ff4d8d;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #7c3aed;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+        }
+
+        .blog-card h3 {
+            margin-top: 0;
+            color: #7c3aed;
+        }
+
+        .blog-card p {
+            color: #555;
+        }
+
+        .blog-card a {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #ff4d8d;
+            font-weight: bold;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #7c3aed, #ff4d8d);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-radius: 25px;
+            margin-top: 80px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .cta button {
+            background: white;
+            color: #ff4d8d;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .cta button:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 80px;
+        }
+
+        /* BLOG ARTIKEL VORLAGE */
+
+        .blog-article {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            margin-top: 60px;
+        }
+
+        .blog-article h2 {
+            color: #7c3aed;
+            margin-top: 0;
+        }
+
+        .blog-meta {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 25px;
+        }
+
+        .blog-article p {
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .highlight-box {
+            background: #fff1f7;
+            padding: 20px;
+            border-left: 5px solid #ff4d8d;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FlirtAkademie</h1>
+    <p>Professionelle Strategien für Dating, Anziehung & erfolgreiche Beziehungen</p>
+</header>
+
+<nav>
+    <a href="#">Startseite</a>
+    <a href="#">Dating Tipps</a>
+    <a href="#">Beziehungen</a>
+    <a href="#">Selbstbewusstsein</a>
+    <a href="#">Kontakt</a>
+</nav>
+
+<div class="container">
+
+    <!-- BLOG ÜBERSICHT -->
+    <section class="blog-grid">
+
+        <div class="blog-card">
+            <h3>Die 5 größten Fehler beim ersten Date</h3>
+            <p>Vermeide diese typischen Fehler und steigere deine Chancen auf ein zweites Treffen deutlich.</p>
+            <a href="#">Weiterlesen →</a>
+        </div>
+
+        <div class="blog-card">
+            <h3>Wie du echte Anziehung aufbaust</h3>
+            <p>Psychologische Prinzipien, mit denen du natürliche und starke Anziehung erzeugst.</p>
+            <a href="#">Weiterlesen →</a>
+        </div>
+
+        <div class="blog-card">
+            <h3>Selbstbewusst flirten – so geht’s</h3>
+            <p>Lerne, wie du souverän auftrittst und beim Flirten authentisch wirkst.</p>
+            <a href="#">Weiterlesen →</a>
+        </div>
+
+    </section>
+
+    <!-- BLOG ARTIKEL VORLAGE (KOPIEREN FÜR NEUE BLOGS) -->
+
+    <section class="blog-article">
+        <h2>[Hier kommt dein Blogtitel]</h2>
+        <div class="blog-meta">Veröffentlicht am [Datum] | Kategorie: Dating</div>
+
+        <p>Hier beginnt dein Blogartikel. Schreibe hier deine Einleitung und hole den Leser emotional ab.</p>
+
+        <div class="highlight-box">
+            💡 Profi-Tipp: Hier kannst du besonders wichtige Aussagen hervorheben.
+        </div>
+
+        <h3>Zwischenüberschrift</h3>
+        <p>Hier folgt der Hauptteil deines Artikels. Du kannst beliebig viele Absätze hinzufügen.</p>
+
+        <p>Am Ende kannst du mit einer klaren Botschaft oder Handlungsaufforderung abschließen.</p>
+    </section>
+
+    <section class="cta">
+        <h2>Werde zum Dating-Profi</h2>
+        <p>Erhalte regelmäßig neue Strategien und Tipps rund um Dating & Beziehungen.</p>
+        <button>Newsletter abonnieren</button>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 FlirtAkademie – Alle Rechte vorbehalten</p>
+</footer>
+
+</body>
+</html>
